@@ -1,0 +1,16 @@
+channel_name: "Faceless Psychology"
+language: "en"
+video_length_minutes: 8
+voice:
+  provider: "elevenlabs"
+  voice_id: "Adam"
+thumbnail:
+  style: "cinematic high contrast minimal text"
+
+llm:
+  provider: "gemini"
+  model: "gemini-1.5-flash"
+# llm:
+#   model: "gpt-4o-mini"
+output:
+  base_dir: "outputs"
