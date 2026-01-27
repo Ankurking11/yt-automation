@@ -9,7 +9,7 @@ thumbnail:
 
 llm:
   provider: "gemini"
-  model: "gemini-1.5-flash"
+  model: "models/gemini-pro"
 # llm:
 #   model: "gpt-4o-mini"
 output:
